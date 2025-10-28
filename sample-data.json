@@ -1,0 +1,122 @@
+[
+  {
+    "title": "To Kill a Mockingbird",
+    "author": "Harper Lee",
+    "genre": "Fiction",
+    "price": 14.99,
+    "stock": 25,
+    "publishedYear": 1960
+  },
+  {
+    "title": "1984",
+    "author": "George Orwell",
+    "genre": "Dystopian",
+    "price": 13.99,
+    "stock": 30,
+    "publishedYear": 1949
+  },
+  {
+    "title": "The Great Gatsby",
+    "author": "F. Scott Fitzgerald",
+    "genre": "Fiction",
+    "price": 12.99,
+    "stock": 0,
+    "publishedYear": 1925
+  },
+  {
+    "title": "Pride and Prejudice",
+    "author": "Jane Austen",
+    "genre": "Romance",
+    "price": 11.99,
+    "stock": 15,
+    "publishedYear": 1813
+  },
+  {
+    "title": "The Catcher in the Rye",
+    "author": "J.D. Salinger",
+    "genre": "Fiction",
+    "price": 13.50,
+    "stock": 20,
+    "publishedYear": 1951
+  },
+  {
+    "title": "Harry Potter and the Sorcerer's Stone",
+    "author": "J.K. Rowling",
+    "genre": "Fantasy",
+    "price": 19.99,
+    "stock": 50,
+    "publishedYear": 1997
+  },
+  {
+    "title": "The Hobbit",
+    "author": "J.R.R. Tolkien",
+    "genre": "Fantasy",
+    "price": 15.99,
+    "stock": 35,
+    "publishedYear": 1937
+  },
+  {
+    "title": "Brave New World",
+    "author": "Aldous Huxley",
+    "genre": "Dystopian",
+    "price": 14.50,
+    "stock": 0,
+    "publishedYear": 1932
+  },
+  {
+    "title": "The Lord of the Rings",
+    "author": "J.R.R. Tolkien",
+    "genre": "Fantasy",
+    "price": 29.99,
+    "stock": 40,
+    "publishedYear": 1954
+  },
+  {
+    "title": "Animal Farm",
+    "author": "George Orwell",
+    "genre": "Political Satire",
+    "price": 10.99,
+    "stock": 22,
+    "publishedYear": 1945
+  },
+  {
+    "title": "Jane Eyre",
+    "author": "Charlotte Brontë",
+    "genre": "Romance",
+    "price": 12.50,
+    "stock": 18,
+    "publishedYear": 1847
+  },
+  {
+    "title": "Fahrenheit 451",
+    "author": "Ray Bradbury",
+    "genre": "Dystopian",
+    "price": 13.99,
+    "stock": 0,
+    "publishedYear": 1953
+  },
+  {
+    "title": "Moby-Dick",
+    "author": "Herman Melville",
+    "genre": "Adventure",
+    "price": 16.99,
+    "stock": 12,
+    "publishedYear": 1851
+  },
+  {
+    "title": "The Chronicles of Narnia",
+    "author": "C.S. Lewis",
+    "genre": "Fantasy",
+    "price": 24.99,
+    "stock": 28,
+    "publishedYear": 1950
+  },
+  {
+    "title": "Wuthering Heights",
+    "author": "Emily Brontë",
+    "genre": "Romance",
+    "price": 11.99,
+    "stock": 16,
+    "publishedYear": 1847
+  }
+]
